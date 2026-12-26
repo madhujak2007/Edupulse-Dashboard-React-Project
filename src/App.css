@@ -1,0 +1,82 @@
+
+/* Global Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+/* Main Application */
+
+.app-container {
+    display: flex;
+    align-items: flex-start;
+    width: 100%;
+    min-height: 100vh;
+    background: #f8fafc;
+}
+
+/* Main Content */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #f8fafc;
+}
+
+/* Page Area */
+
+.page-content {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    padding: 25px;
+}
+
+/* Common Form Elements */
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .app-container {
+        display: block;
+    }
+
+    .main-content {
+        width: 100%;
+        min-height: 100vh;
+    }
+
+    .page-content {
+        padding: 16px;
+        padding-top: 20px;
+    }
+}
